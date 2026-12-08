@@ -1,0 +1,20 @@
+{
+  "name": "orbital_compute",
+  "package": "orbital-compute",
+  "version": "1.0.0",
+  "title": "مكتبة orbital_compute للغة APL",
+  "description": "مكتبة orbital_compute للغة APL. كلمات عربية للغة APL تلف حزمة orbital_compute.",
+  "entry": "orbital_compute_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "orbital-compute"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "orbital_compute"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-orbital_compute"
+}
